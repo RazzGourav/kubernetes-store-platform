@@ -1,0 +1,11 @@
+image:
+  repository: postgres
+  tag: "15"
+
+auth:
+  username: platform
+  password: platform
+  database: platform
+
+storage:
+  size: 1Gi

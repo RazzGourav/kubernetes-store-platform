@@ -1,0 +1,12 @@
+backend:
+  image: platform-backend:5.0
+  replicas: 2
+
+dashboard:
+  image: platform-dashboard:3.0
+
+postgres:
+  storage: 5Gi
+
+ingress:
+  host: yourdomain.com

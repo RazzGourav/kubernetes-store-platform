@@ -1,0 +1,19 @@
+cat <<EOF > .gitignore
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Node / React Dashboard
+node_modules/
+dist/
+build/
+.npm/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+EOF

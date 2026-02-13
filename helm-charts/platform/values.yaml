@@ -1,0 +1,17 @@
+image:
+  repository: platform-dashboard
+  tag: "0.1"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+backend:
+  # This is the URL the frontend uses to talk to the backend
+  apiBase: "http://backend:8000/api/stores"
+
+ingress:
+  enabled: true
+  className: nginx
+  host: dashboard.localdev

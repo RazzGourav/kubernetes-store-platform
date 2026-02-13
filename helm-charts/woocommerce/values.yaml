@@ -1,0 +1,15 @@
+store:
+  name: alpha
+  domain: alpha.localdev
+
+mysql:
+  image: mysql:8.0
+  database: wordpress
+  user: wpuser
+  password: wppassword
+  rootPassword: rootpassword
+  storage: 1Gi
+
+wordpress:
+  image: wordpress:6.5-php8.2-apache
+  storage: 1Gi

@@ -1,0 +1,6 @@
+image:
+  repository: platform-backend
+  tag: "7.0"
+  pullPolicy: IfNotPresent
+env:
+  DATABASE_URL: postgresql://platform:platform@postgres:5432/platform
