@@ -2,7 +2,7 @@
 
 > **Production-Grade Multi-Tenant Store Orchestration System**
 
-demo - https://drive.google.com/file/d/1jugLu6OLq3odX_LdjqvOS_T1chXqXiry/view?usp=drivesdk
+[`Demo Video`](https://drive.google.com/file/d/1jugLu6OLq3odX_LdjqvOS_T1chXqXiry/view?usp=drivesdk)
 ---
 
 ## What This Is
@@ -754,4 +754,5 @@ k3d cluster delete store-platform
 
 
 For architecture decisions, tradeoffs, failure handling, and scaling strategy → see [`SYSTEM_DESIGN.md`](./SYSTEM_DESIGN.md)
+
 
